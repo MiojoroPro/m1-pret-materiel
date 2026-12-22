@@ -4,59 +4,76 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Équipements | Prêt de matériel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
   </head>
   <body>
     <header>
-      <h1>Prêt de matériel</h1>
-      <nav>
-        <a href="index.html">Accueil</a>
-        <a href="liste.html">Équipements</a>
-        <a href="formulaire.html">Nouveau prêt</a>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <a class="navbar-brand" href="liste.html">Prêt de matériel</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigationPrincipale" aria-controls="navigationPrincipale" aria-expanded="false" aria-label="Afficher ou masquer la navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navigationPrincipale">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="liste.html" aria-current="page">Équipements</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="formulaire.html">Nouveau prêt</a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </nav>
     </header>
 
-    <main>
-      <h2>Équipements</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Référence</th>
-            <th>Désignation</th>
-            <th>État</th>
-            <th>Action</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>VP-001</td>
-            <td>Vidéoprojecteur</td>
-            <td>Disponible</td>
-            <td><a href="detail.html">Voir</a></td>
-          </tr>
-          <tr>
-            <td>MT-002</td>
-            <td>Moniteur</td>
-            <td>Prêté</td>
-            <td><a href="detail.html">Voir</a></td>
-          </tr>
-          <tr>
-            <td>PC-003</td>
-            <td>Ordinateur portable</td>
-            <td>En panne</td>
-            <td><a href="detail.html">Voir</a></td>
-          </tr>
-          <tr>
-            <td>MC-004</td>
-            <td>Microphone</td>
-            <td>Disponible</td>
-            <td><a href="detail.html">Voir</a></td>
-          </tr>
-        </tbody>
-      </table>
+    <main class="container my-4">
+      <h1 class="h2 mb-4">Équipements</h1>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+          <thead>
+            <tr>
+              <th scope="col">Référence</th>
+              <th scope="col">Désignation</th>
+              <th scope="col">État</th>
+              <th scope="col">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>VP-001</td>
+              <td>Vidéoprojecteur</td>
+              <td><span class="badge text-bg-success">Disponible</span></td>
+              <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
+            </tr>
+            <tr>
+              <td>MT-002</td>
+              <td>Moniteur</td>
+              <td><span class="badge text-bg-warning">Prêté</span></td>
+              <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
+            </tr>
+            <tr>
+              <td>PC-003</td>
+              <td>Ordinateur portable</td>
+              <td><span class="badge text-bg-danger">En panne</span></td>
+              <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
+            </tr>
+            <tr>
+              <td>MC-004</td>
+              <td>Microphone</td>
+              <td><span class="badge text-bg-success">Disponible</span></td>
+              <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </main>
 
-    <footer>
-      <p>© 2026 ITUniversity</p>
+    <footer class="border-top mt-5 py-3 text-center text-body-secondary small">
+      <p class="mb-0">© 2026 ITUniversity</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
