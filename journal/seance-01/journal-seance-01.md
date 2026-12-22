@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Numéro ETU** | |
-| **Nom et prénom** | |
-| **Date** | |
-| **Durée réelle** | |
-| **Dépôt public** | |
+| **Numéro ETU** | **[À COMPLÉTER]** |
+| **Nom et prénom** | **[À COMPLÉTER]** |
+| **Date** | 22/12/2026 |
+| **Durée réelle** | **[À COMPLÉTER à la fin]** |
+| **Dépôt public** | https://github.com/MiojoroPro/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+| **Dernier commit** | **[À COMPLÉTER à la fin]** |
 
 ---
 
@@ -32,10 +32,10 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
-| | 3 | | | |
-| | 4 | | | |
+| 07:33 | 1 | `liste.html` complété, 4 équipements dans le tableau | Balises de structure confondues : `tr`, `head` et `body` à la place de `nav`, `header` et `main` | Explications puis corrections de l'IA, reportées dans le fichier |
+| 07:47 | 2 | `formulaire.html` : attributs `name` et `type` complétés, 4 options ajoutées | **[À COMPLÉTER]** | **[À COMPLÉTER]** |
+| 07:51 | 3 | Bootstrap ajouté à `liste.html` : navigation, tableau, pastilles, boutons, pied de page | **[À COMPLÉTER]** | **[À COMPLÉTER]** |
+| 07:58 | 4 | Test responsive à 360, 768 et 1280 px ; captures de la liste et du formulaire | À 360 px, le tableau est plus large que la zone visible | `.table-responsive` confine le défilement horizontal au tableau sans élargir la page |
 | | 5 | | | |
 | | 6 | | | |
 
@@ -43,15 +43,15 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : **[À COMPLÉTER avec vos mots : à quoi sert `meta viewport` ? Que contient `thead`, et que contient `tbody` ?]**
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : **[À COMPLÉTER avec vos mots : `id` est relié à quoi ? `name` est envoyé où ?]**
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : Elle est repliée sous 992 px et s'affiche à partir de 992 px. La classe `navbar-expand-lg` utilise le breakpoint `lg` de Bootstrap.
 
 ---
 
@@ -61,23 +61,53 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Partie / niveau** : mise en place
+- **Essai seul avant le prompt** (durée, résultat) : j'ai lancé `mkdir -p` avec deux dossiers dans PowerShell, la commande a échoué
+- **Prompt envoyé** : le message d'erreur de `mkdir`, collé tel quel
+- **Réponse retenue** (résumé) : dans PowerShell, séparer les dossiers par des virgules ; `ni` crée des fichiers vides. L'IA a aussi donné les commandes Git du premier envoi.
+- **Réponse rejetée ou modifiée**, avec la raison : **[À COMPLÉTER]**
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : `tree /F` affiche la structure demandée, puis `git push` réussi
+- **Apprentissage** (une phrase, avec vos mots) : **[À COMPLÉTER]**
 
 ### Échange n° 2
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
+- **Partie / niveau** : partie 1, niveau 1
+- **Essai seul avant le prompt** (durée, résultat) : **[À COMPLÉTER : durée réelle]**, j'avais mis `<tr>` autour du menu, puis `<head>` et `<body>` à la place de `<header>` et `<main>`
+- **Prompt envoyé** : « je sais pas quoi mettre », « qu'est qui manque », « corrige toi même », puis « donne les equipement complète le fichier vous même », avec mon code
+- **Réponse retenue** (résumé) : rôle des 4 balises de structure, puis correction de `header`, `nav`, `main` et du lien « Voir ». L'IA a aussi fourni les 3 lignes d'équipements.
+- **Réponse rejetée ou modifiée**, avec la raison : **[À COMPLÉTER]**
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : **[À COMPLÉTER]**
+- **Apprentissage** (une phrase, avec vos mots) : **[À COMPLÉTER]**
+
+### Échange n° 3
+
+- **Partie / niveau** : partie 2, niveau 1
+- **Essai seul avant le prompt** (durée, résultat) : **[À COMPLÉTER]**
+- **Prompt envoyé** : « est ce que tu peux le faire pour moi », puis « est ce ok pour la partie 2 », avec mon code
+- **Réponse retenue** (résumé) : l'IA a refusé de faire le TP à ma place, mais a donné les valeurs des attributs `type` et la règle pour `name`. À la relecture, elle a signalé que le `<title>` était resté celui de la liste.
+- **Réponse rejetée ou modifiée**, avec la raison : **[À COMPLÉTER]**
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : **[À COMPLÉTER]**
+- **Apprentissage** (une phrase, avec vos mots) : **[À COMPLÉTER]**
+
+### Échange n° 4
+
+- **Partie / niveau** : partie 3, niveau 2
+- **Essai seul avant le prompt** (durée, résultat) : **[À COMPLÉTER]**
+- **Prompt envoyé** : demande de relecture de `liste.html` avec Bootstrap
+- **Réponse retenue** (résumé) : l'IA avait donné la liste des classes par balise et le code d'une pastille. À la relecture, elle a conseillé de faire pointer la marque vers `index.html`.
+- **Réponse rejetée ou modifiée**, avec la raison : **[À COMPLÉTER : origine de la navigation, de `scope`, de `align-middle` et des attributs `aria`]**
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : **[À COMPLÉTER]**
+- **Apprentissage** (une phrase, avec vos mots) : **[À COMPLÉTER]**
+
+### Échange n° 5
+
+- **Partie / niveau** : journal
+- **Essai seul avant le prompt** (durée, résultat) : aucun
+- **Prompt envoyé** : « je sais pas comment mettre à jour le journal fait le pour moi », puis « donne en entier »
+- **Réponse retenue** (résumé) : l'IA a rempli les faits tirés de nos échanges et laissé mes réponses personnelles à compléter
+- **Réponse rejetée ou modifiée**, avec la raison : **[À COMPLÉTER]**
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : **[À COMPLÉTER : relecture de chaque ligne]**
+- **Apprentissage** (une phrase, avec vos mots) : **[À COMPLÉTER]**
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
@@ -87,7 +117,9 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 | Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
 |---|---|---|---|
-| | | | |
+| `mkdir : Impossible de trouver un paramètre positionnel` | PowerShell n'accepte pas plusieurs dossiers séparés par des espaces | Séparer les dossiers par des virgules | **[À COMPLÉTER]** |
+| Titre et menu placés dans un second `<head>` | Confusion entre `<head>` et `<header>` | Remplacé par `<header>` | **[À COMPLÉTER]** |
+| Validateur W3C : `503 Service Unavailable` | Serveur du validateur indisponible | **[À COMPLÉTER]** | **[À COMPLÉTER]** |
 
 ---
 
@@ -162,6 +194,6 @@ Pour le défi C (Tailwind), complétez la comparaison :
 - [ ] Pages validées sans erreur
 - [ ] Numéro ETU renseigné en tête de journal
 - [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
 - [ ] Sources placées dans `seance-01/`, commits poussés
 - [ ] Tag `seance-01` créé et poussé
